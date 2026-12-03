@@ -1,20 +1,17 @@
+
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=34&duration=2800&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=👋+Hi,+I'm+Sahil+Vaidya;Data+Analyst;Python+Developer;SQL+%7C+Power+BI+%7C+Excel;Machine+Learning+Enthusiast;Open+to+Full-Time+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=34&duration=2800&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=👋+Hi,+I'm+Sahil+Vaidya;Data+Scientist;Python+Developer;Machine+Learning+Enthusiast;Deep+Learning+%7C+SQL+%7C+Python;Open+to+Full-Time+Opportunities" alt="Typing SVG" />
 </h1>
 
-<h3 align="center">💼 Data Analyst | Python Developer | SQL • Power BI • Excel • Data Visualization | Open to Work</h3>
+<h3 align="center">🧠 Aspiring Data Scientist | Python Developer | Machine Learning | Deep Learning | SQL | Data Science</h3>
 
 <p align="center">
   <a href="https://github.com/sahilvaidya150-png">
     <img src="https://komarev.com/ghpvc/?username=sahilvaidya150-png&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
   </a>
-
-  <img src="https://img.shields.io/badge/Data%20Analyst-Professional-blue?style=for-the-badge&logo=databricks&logoColor=white"/>
-
+  <img src="https://img.shields.io/badge/Data%20Scientist-Professional-blue?style=for-the-badge&logo=databricks&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-  <img src="https://img.shields.io/badge/SQL-Power%20BI%20%7C%20Excel-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-
+  <img src="https://img.shields.io/badge/Machine-Learning-orange?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Open%20to-Full--Time%20Opportunities-success?style=for-the-badge"/>
 </p>
 
@@ -24,14 +21,15 @@
 
 # 👨‍💻 About Me
 
-- 🚀 **Data Analyst | Python Developer**
-- 📊 Passionate about transforming raw data into meaningful business insights.
-- 🐍 Skilled in **Python, SQL, Power BI, Excel, Pandas, NumPy, and Matplotlib**.
-- 📈 Interested in **Data Analytics, Business Intelligence, Data Visualization, and Machine Learning**.
-- 🌱 Currently learning **Machine Learning, Statistics, and Advanced Data Analytics**.
-- 💡 I enjoy solving real-world problems through data-driven solutions.
-- 🤝 Open to collaborating on **Python**, **Data Analytics**, and **Open Source** projects.
-- 💼 Actively seeking **Full-Time Opportunities** as a **Data Analyst** or **Python Developer**.
+- 🚀 **Aspiring Data Scientist | Python Developer**
+- 🧠 Passionate about using data, statistics, and machine learning to solve real-world problems.
+- 🐍 Skilled in **Python, SQL, Pandas, NumPy, Matplotlib, and Seaborn**.
+- 🤖 Interested in **Machine Learning, Deep Learning, Artificial Intelligence, and Predictive Modeling**.
+- 📊 Experienced in data cleaning, exploratory data analysis (EDA), feature engineering, and data visualization.
+- 🌱 Currently learning **Machine Learning, Statistics, Model Evaluation, and Advanced Data Science**.
+- 💡 I enjoy building intelligent, data-driven solutions.
+- 🤝 Open to collaborating on **Data Science, Machine Learning, Python, and Open Source projects**.
+- 💼 Actively seeking **Full-Time Opportunities** as a **Data Scientist** or **Python Developer**.
 - 📫 Email: **sahilvaidya150@gmail.com**
 - 📍 Location: **Hyderabad, Telangana, India**
 
@@ -39,47 +37,81 @@
 
 # 🛠️ Tech Stack
 
-### 👨‍💻 Languages
+### 👨‍💻 Programming Languages
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp" />
 </p>
 
-### 📊 Data Analytics
+### 📊 Data Science & Python Libraries
 
 <p align="left">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=pandas,numpy,excel,jupyter,anaconda" />
-  <img src="https://api.iconify.design/logos/microsoft-power-bi.svg" width="48" height="48" alt="Power BI"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=pandas,numpy,matplotlib,seaborn,jupyter,anaconda"/>
+</p>
+
+### 🤖 Machine Learning & AI
+
+<p align="left">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=scikitlearn,tensorflow,pytorch"/>
 </p>
 
 ### 🗄️ Database
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql"/>
 </p>
 
-### 💻 Tools & Apps
+### 💻 Tools & Technologies
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" height="48"/>
 </p>
 
-## 🌟 Featured Projects
+### 📈 Data Visualization
 
+<p align="left">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=powerbi,excel"/>
+</p>
+
+---
+
+# 🧠 Core Data Science Skills
+
+- Data Collection and Data Preprocessing
+- Data Cleaning and Data Transformation
+- Exploratory Data Analysis (EDA)
+- Statistics and Probability
+- Feature Engineering
+- Data Visualization
+- Supervised Machine Learning
+- Unsupervised Machine Learning
+- Regression and Classification
+- Model Training and Evaluation
+- Cross-Validation
+- Hyperparameter Tuning
+- Predictive Modeling
+- Python Automation
+
+---
+
+# 🌟 Featured Projects
 
 <div align="center">
 
 | 🚀 Project | 📋 Overview | ⚙️ Tech Stack |
 |:-----------|:------------|:--------------|
-| 📊 **Sales Analytics Dashboard** | Interactive dashboard for analyzing sales trends, KPIs, and business performance. | <img src="https://skillicons.dev/icons?i=python" height="32"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="32"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/> |
-| 📈 **Data Analysis with Python** | Performed data cleaning, exploratory data analysis (EDA), and visualization using Python libraries. | <img src="https://skillicons.dev/icons?i=python" height="32"/> <img src="https://skillicons.dev/icons?i=pandas,numpy" height="32"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="32"/> |
-| 🗄️ **SQL Analytics Project** | Wrote optimized SQL queries for business reporting, KPI analysis, and database management. | <img src="https://skillicons.dev/icons?i=mysql" height="32"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32"/> |
-| 🐍 **Python Automation Scripts** | Automated file processing, report generation, and everyday tasks using Python. | <img src="https://skillicons.dev/icons?i=python" height="32"/> |
-| 📚 **Python Learning Repository** | Comprehensive repository featuring Python fundamentals, OOP, Exception Handling, and File Handling programs. | <img src="https://skillicons.dev/icons?i=python,git,github,vscode" height="32"/> |
+| 🌾 **Smart Agriculture MLOps** | Machine learning-based agricultural prediction system for analyzing agricultural data and predicting crop yield. | Python, Pandas, NumPy, Scikit-learn, FastAPI, MLflow |
+| 🚴 **NYC Citi Bike Data Science** | Analyzed millions of bike trips, performed EDA, feature engineering, and explored trip duration and demand patterns. | Python, Pandas, NumPy, Matplotlib, SQL |
+| 💳 **Fraud Detection System** | Machine learning project focused on identifying potentially fraudulent financial transactions. | Python, Pandas, Scikit-learn, SQL |
+| 🥗 **WasteWise AI** | Intelligent food waste prediction and inventory optimization system using machine learning concepts. | Python, MySQL, Pandas, Streamlit, MLflow |
+| 📊 **Sales Prediction Project** | Analyzing business data, identifying trends, and developing predictive models. | Python, SQL, Machine Learning |
 
 </div>
 
-# 📊 GitHub Statistics
+---
 
-<!-- ========================== GitHub Analytics ========================== -->
+# 📊 GitHub Statistics
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
@@ -113,11 +145,12 @@
 
 <p align="center">
   <i>
-    Passionate about building scalable Python applications, analyzing data,
-    and transforming insights into impactful solutions.
+    Passionate about building intelligent applications, developing machine learning models,
+    and transforming data into meaningful insights.
   </i>
 </p>
 
+---
 
 # 🤝 Let's Connect
 
@@ -136,13 +169,13 @@
 </p>
 
 <p align="center">
-  <b>💼 Open to Full-Time Opportunities • 📊 Data Analyst • 🐍 Python Developer</b>
+  <b>🧠 Data Scientist • 🐍 Python Developer • 🤖 Machine Learning Enthusiast</b>
 </p>
 
 ---
 
 <p align="center">
-  <i>"Transforming raw data into meaningful insights using Python, SQL, Power BI, and Excel."</i><br/>
+  <i>"Turning data into intelligence and building innovative solutions with Python, Statistics, and Machine Learning."</i><br/>
   <b>— Sahil Vaidya</b>
 </p>
 
