@@ -1,184 +1,186 @@
+# 👋 Hi, I'm Sahil Vaidya
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=34&duration=2800&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=👋+Hi,+I'm+Sahil+Vaidya;Data+Scientist;Python+Developer;Machine+Learning+Enthusiast;Deep+Learning+%7C+SQL+%7C+Python;Open+to+Full-Time+Opportunities" alt="Typing SVG" />
-</h1>
+<h3 align="center">
+  Aspiring Data Scientist | Python Developer | Machine Learning Enthusiast
+</h3>
 
-<h3 align="center">🧠 Aspiring Data Scientist | Python Developer | Machine Learning | Deep Learning | SQL | Data Science</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Data+Scientist;Python+%7C+SQL+%7C+Machine+Learning;Deep+Learning+%7C+Data+Analytics;Open+to+Entry-Level+Opportunities" alt="Typing SVG" />
+</p>
 
 <p align="center">
   <a href="https://github.com/sahilvaidya150-png">
-    <img src="https://komarev.com/ghpvc/?username=sahilvaidya150-png&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+    <img src="https://komarev.com/ghpvc/?username=sahilvaidya150-png&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
   </a>
-  <img src="https://img.shields.io/badge/Data%20Scientist-Professional-blue?style=for-the-badge&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Machine-Learning-orange?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Open%20to-Full--Time%20Opportunities-success?style=for-the-badge"/>
-</p>
-
-<img align="right" alt="Coding" width="380" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
-
----
-
-# 👨‍💻 About Me
-
-- 🚀 **Aspiring Data Scientist | Python Developer**
-- 🧠 Passionate about using data, statistics, and machine learning to solve real-world problems.
-- 🐍 Skilled in **Python, SQL, Pandas, NumPy, Matplotlib, and Seaborn**.
-- 🤖 Interested in **Machine Learning, Deep Learning, Artificial Intelligence, and Predictive Modeling**.
-- 📊 Experienced in data cleaning, exploratory data analysis (EDA), feature engineering, and data visualization.
-- 🌱 Currently learning **Machine Learning, Statistics, Model Evaluation, and Advanced Data Science**.
-- 💡 I enjoy building intelligent, data-driven solutions.
-- 🤝 Open to collaborating on **Data Science, Machine Learning, Python, and Open Source projects**.
-- 💼 Actively seeking **Full-Time Opportunities** as a **Data Scientist** or **Python Developer**.
-- 📫 Email: **sahilvaidya150@gmail.com**
-- 📍 Location: **Hyderabad, Telangana, India**
-
----
-
-# 🛠️ Tech Stack
-
-### 👨‍💻 Programming Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp" />
-</p>
-
-### 📊 Data Science & Python Libraries
-
-<p align="left">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=pandas,numpy,matplotlib,seaborn,jupyter,anaconda"/>
-</p>
-
-### 🤖 Machine Learning & AI
-
-<p align="left">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=scikitlearn,tensorflow,pytorch"/>
-</p>
-
-### 🗄️ Database
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgresql"/>
-</p>
-
-### 💻 Tools & Technologies
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" height="48"/>
-</p>
-
-### 📈 Data Visualization
-
-<p align="left">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=powerbi,excel"/>
+  <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Machine-Learning-orange?style=for-the-badge" alt="Machine Learning"/>
+  <img src="https://img.shields.io/badge/Open%20to-Work-success?style=for-the-badge" alt="Open to Work"/>
 </p>
 
 ---
 
-# 🧠 Core Data Science Skills
+## 👨‍💻 About Me
 
-- Data Collection and Data Preprocessing
-- Data Cleaning and Data Transformation
-- Exploratory Data Analysis (EDA)
-- Statistics and Probability
-- Feature Engineering
-- Data Visualization
-- Supervised Machine Learning
-- Unsupervised Machine Learning
+I'm a Computer Science Engineering graduate passionate about Data Science, Machine Learning, and Artificial Intelligence.
+
+I enjoy exploring datasets, extracting meaningful insights, developing predictive models, and building Python-based applications.
+
+- 🎓 Computer Science Engineering Graduate
+- 🐍 Interested in Python programming and data analysis.
+- 📊 Interested in data cleaning, exploratory data analysis, and visualization.
+- 🤖 Learning and developing Machine Learning and Deep Learning projects.
+- 🧠 Exploring statistics, model evaluation, and predictive analytics.
+- 🚀 Building practical projects to strengthen my technical skills.
+- 💼 Seeking entry-level opportunities as a **Data Scientist / Junior Data Scientist**.
+- 📍 Hyderabad, Telangana, India.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming and Data Analysis
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,mysql" alt="Python and MySQL"/>
+</p>
+
+- Python
+- SQL
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Excel
+
+### Machine Learning and Deep Learning
+
+<p>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=scikitlearn,tensorflow" alt="Machine Learning and TensorFlow"/>
+</p>
+
+- Supervised Learning
+- Unsupervised Learning
 - Regression and Classification
-- Model Training and Evaluation
+- Model Evaluation
 - Cross-Validation
-- Hyperparameter Tuning
-- Predictive Modeling
-- Python Automation
+- Artificial Neural Networks
+- TensorFlow and Keras
+
+### Databases, Visualization and Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql,git,github,vscode,docker" alt="Tools and Technologies"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=powerbi,excel,jupyter" alt="Data Tools"/>
+</p>
+
+- MySQL
+- PostgreSQL
+- Power BI
+- Excel
+- Jupyter Notebook
+- Git and GitHub
+- VS Code
+- FastAPI
 
 ---
 
-# 🌟 Featured Projects
+## 🚀 Featured Projects
 
-<div align="center">
+### 1. ❄️ Data Center Cooling – Temperature Forecasting Using ANN
 
-| 🚀 Project | 📋 Overview | ⚙️ Tech Stack |
-|:-----------|:------------|:--------------|
-| 🌾 **Smart Agriculture MLOps** | Machine learning-based agricultural prediction system for analyzing agricultural data and predicting crop yield. | Python, Pandas, NumPy, Scikit-learn, FastAPI, MLflow |
-| 🚴 **NYC Citi Bike Data Science** | Analyzed millions of bike trips, performed EDA, feature engineering, and explored trip duration and demand patterns. | Python, Pandas, NumPy, Matplotlib, SQL |
-| 💳 **Fraud Detection System** | Machine learning project focused on identifying potentially fraudulent financial transactions. | Python, Pandas, Scikit-learn, SQL |
-| 🥗 **WasteWise AI** | Intelligent food waste prediction and inventory optimization system using machine learning concepts. | Python, MySQL, Pandas, Streamlit, MLflow |
-| 📊 **Sales Prediction Project** | Analyzing business data, identifying trends, and developing predictive models. | Python, SQL, Machine Learning |
+**Technologies:** Python, TensorFlow, Keras, FastAPI, React, PostgreSQL
 
-</div>
+- Developed an Artificial Neural Network-based prototype for forecasting data center inlet air temperature.
+- Designed a 30-minute-ahead temperature forecasting workflow.
+- Integrated machine learning with a FastAPI backend and interactive dashboard.
+- Worked with sensor data for data center temperature monitoring.
 
----
+🔗 **[View Project Repository](https://github.com/sahilvaidya150-png/Data_Center_Cooling_ANN)**
 
-# 📊 GitHub Statistics
+### 2. 💳 Fraud Detection System
 
-<h2 align="center">📊 GitHub Analytics</h2>
+**Technologies:** Python, Pandas, Scikit-learn, FastAPI, React, SQLite
 
-<p align="center">
-  <a href="https://github.com/sahilvaidya150-png">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=sahilvaidya150-png&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats"/>
-  </a>
+- Developed a machine learning application for identifying potentially fraudulent financial transactions.
+- Performed data preprocessing and model development.
+- Built an API-based prediction workflow.
+- Integrated a dashboard and prediction history functionality.
 
-  <a href="https://github.com/sahilvaidya150-png">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahilvaidya150-png&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
-  </a>
-</p>
+🔗 **[View Project Repository](https://github.com/sahilvaidya150-png/Fraud-Detection-System)**
 
-<p align="center">
-  <a href="https://github.com/sahilvaidya150-png">
-    <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=sahilvaidya150-png&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-  </a>
-</p>
+### 3. 📊 Adult Income Analysis and Classification
 
-<p align="center">
-  <a href="https://github.com/sahilvaidya150-png">
-    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sahilvaidya150-png&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph"/>
-  </a>
-</p>
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
 
-<p align="center">
-  <a href="https://github.com/sahilvaidya150-png">
-    <img src="https://github-profile-trophy.vercel.app/?username=sahilvaidya150-png&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=15" alt="GitHub Trophies"/>
-  </a>
-</p>
+- Performed exploratory data analysis on the Adult Income dataset.
+- Analyzed income distribution, education, age, and occupation patterns.
+- Created data visualizations and performed data preprocessing.
+- Compared Logistic Regression, Decision Tree, Random Forest, and Gradient Boosting classifiers.
 
-<p align="center">
-  <i>
-    Passionate about building intelligent applications, developing machine learning models,
-    and transforming data into meaningful insights.
-  </i>
-</p>
+🔗 **[View Project Repository](https://github.com/sahilvaidya150-png/Adult_Income_Project)**
+
+### 4. 🎬 Movie Review Sentiment Analysis
+
+**Technologies:** Python, NLP, TensorFlow / Keras, Scikit-learn
+
+- Worked on movie review sentiment analysis using Natural Language Processing.
+- Explored text preprocessing and sentiment classification.
+- Developed a notebook-based deep learning project.
+
+🔗 **[View Project Repository](https://github.com/sahilvaidya150-png/Deep-Learning-Projects)**
 
 ---
 
-# 🤝 Let's Connect
+## 📈 Currently Learning
+
+- Advanced Python Programming
+- Statistics and Probability
+- Machine Learning Algorithms
+- Deep Learning and Neural Networks
+- Feature Engineering
+- Model Optimization and Evaluation
+- SQL for Data Analysis
+- Data Science Project Development
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sahil-vaidya-2b87b8423/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Sahil%20Vaidya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sahilvaidya150-png&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahilvaidya150-png&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
 
+<p align="center">
+  <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=sahilvaidya150-png&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sahil-vaidya-2b87b8423/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/sahilvaidya150-png">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
   <a href="mailto:sahilvaidya150@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-sahilvaidya150%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-
-  <a href="https://github.com/sahilvaidya150-png" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-sahilvaidya150--png-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
 <p align="center">
-  <b>🧠 Data Scientist • 🐍 Python Developer • 🤖 Machine Learning Enthusiast</b>
+  <b>Open to Entry-Level Data Scientist and Junior Data Scientist Opportunities</b>
 </p>
 
 ---
 
 <p align="center">
-  <i>"Turning data into intelligence and building innovative solutions with Python, Statistics, and Machine Learning."</i><br/>
-  <b>— Sahil Vaidya</b>
+  <i>"Learning continuously, building with data, and turning ideas into intelligent solutions."</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:00c6ff&height=100&section=footer" alt="Footer"/>
 </p>
