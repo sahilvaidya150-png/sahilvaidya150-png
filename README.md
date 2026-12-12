@@ -1,11 +1,11 @@
 # 👋 Hi, I'm Sahil Vaidya
 
 <h3 align="center">
-  Aspiring Data Scientist | Python Developer | Machine Learning Enthusiast
+  Data Scientist | Python Developer | Machine Learning & Deep Learning
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Data+Scientist;Python+%7C+SQL+%7C+Machine+Learning;Deep+Learning+%7C+Data+Analytics;Open+to+Entry-Level+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+Profile!;Python+%7C+SQL+%7C+Data+Analytics;Machine+Learning+%7C+Deep+Learning;Building+Practical+Data+Science+Projects;Open+to+Entry-Level+Opportunities" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -21,18 +21,22 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science Engineering graduate passionate about Data Science, Machine Learning, and Artificial Intelligence.
+<img align="right" alt="Coding animation" width="340" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
+
+I'm a Computer Science Engineering graduate based in Hyderabad, India, passionate about Data Science, Machine Learning, and Artificial Intelligence.
 
 I enjoy exploring datasets, extracting meaningful insights, developing predictive models, and building Python-based applications.
 
 - 🎓 Computer Science Engineering Graduate
-- 🐍 Interested in Python programming and data analysis.
-- 📊 Interested in data cleaning, exploratory data analysis, and visualization.
-- 🤖 Learning and developing Machine Learning and Deep Learning projects.
-- 🧠 Exploring statistics, model evaluation, and predictive analytics.
-- 🚀 Building practical projects to strengthen my technical skills.
-- 💼 Seeking entry-level opportunities as a **Data Scientist / Junior Data Scientist**.
-- 📍 Hyderabad, Telangana, India.
+- 🐍 Python programming and data analysis
+- 📊 Data cleaning, exploratory data analysis, and visualization
+- 🤖 Machine Learning and Deep Learning projects
+- 🧠 Statistics, model evaluation, and predictive analytics
+- 🚀 Building practical, end-to-end projects
+- 💼 Open to entry-level Data Analyst, Python Developer, and Junior Data Scientist opportunities
+- 📍 Hyderabad, Telangana, India
+
+<br clear="right"/>
 
 ---
 
@@ -55,14 +59,12 @@ I enjoy exploring datasets, extracting meaningful insights, developing predictiv
 ### Machine Learning and Deep Learning
 
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=scikitlearn,tensorflow" alt="Machine Learning and TensorFlow"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=scikitlearn,tensorflow" alt="Scikit-learn and TensorFlow"/>
 </p>
 
-- Supervised Learning
-- Unsupervised Learning
+- Supervised and Unsupervised Learning
 - Regression and Classification
-- Model Evaluation
-- Cross-Validation
+- Model Evaluation and Cross-Validation
 - Artificial Neural Networks
 - TensorFlow and Keras
 
@@ -73,10 +75,8 @@ I enjoy exploring datasets, extracting meaningful insights, developing predictiv
   <img src="https://go-skill-icons.vercel.app/api/icons?i=powerbi,excel,jupyter" alt="Data Tools"/>
 </p>
 
-- MySQL
-- PostgreSQL
-- Power BI
-- Excel
+- MySQL and PostgreSQL
+- Power BI and Excel
 - Jupyter Notebook
 - Git and GitHub
 - VS Code
@@ -88,46 +88,46 @@ I enjoy exploring datasets, extracting meaningful insights, developing predictiv
 
 ### 1. ❄️ Data Center Cooling – Temperature Forecasting Using ANN
 
-**Technologies:** Python, TensorFlow, Keras, FastAPI, React, PostgreSQL
+**Technologies:** Python, TensorFlow, Keras, FastAPI, React, SQLite
 
-- Developed an Artificial Neural Network-based prototype for forecasting data center inlet air temperature.
-- Designed a 30-minute-ahead temperature forecasting workflow.
-- Integrated machine learning with a FastAPI backend and interactive dashboard.
-- Worked with sensor data for data center temperature monitoring.
+- Built an ANN-based prototype to forecast data-center inlet-air temperature 30 minutes ahead.
+- Prepared a time-series workflow using sensor measurements and five-minute sampling.
+- Integrated the model with a FastAPI backend and React dashboard.
+- Documented test performance: MAE 1.2437 °C, RMSE 1.5119 °C, and R² 0.5069.
 
-🔗 **[View Project Repository](https://github.com/sahilvaidya150-png/Data_Center_Cooling_ANN)**
+🔗 [**View Project Repository**](https://github.com/sahilvaidya150-png/Data_Center_Cooling_ANN)
 
 ### 2. 💳 Fraud Detection System
 
 **Technologies:** Python, Pandas, Scikit-learn, FastAPI, React, SQLite
 
-- Developed a machine learning application for identifying potentially fraudulent financial transactions.
-- Performed data preprocessing and model development.
-- Built an API-based prediction workflow.
-- Integrated a dashboard and prediction history functionality.
+- Developed a transaction fraud-scoring demonstration using the PaySim dataset.
+- Built a scikit-learn preprocessing and classification pipeline.
+- Created API-based prediction and dashboard workflows.
+- Added input validation, prediction history, and automated testing instructions.
 
-🔗 **[View Project Repository](https://github.com/sahilvaidya150-png/Fraud-Detection-System)**
+🔗 [**View Project Repository**](https://github.com/sahilvaidya150-png/Fraud-Detection-System)
 
 ### 3. 📊 Adult Income Analysis and Classification
 
 **Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
 
-- Performed exploratory data analysis on the Adult Income dataset.
-- Analyzed income distribution, education, age, and occupation patterns.
-- Created data visualizations and performed data preprocessing.
-- Compared Logistic Regression, Decision Tree, Random Forest, and Gradient Boosting classifiers.
+- Performed exploratory data analysis on the UCI Adult dataset.
+- Analyzed income patterns across age, education, occupation, and working hours.
+- Compared Logistic Regression, Decision Tree, Random Forest, and Gradient Boosting.
+- Achieved a documented holdout ROC-AUC of 0.9238 with Gradient Boosting.
 
-🔗 **[View Project Repository](https://github.com/sahilvaidya150-png/Adult_Income_Project)**
+🔗 [**View Project Repository**](https://github.com/sahilvaidya150-png/Adult_Income_Project)
 
 ### 4. 🎬 Movie Review Sentiment Analysis
 
 **Technologies:** Python, NLP, TensorFlow / Keras, Scikit-learn
 
-- Worked on movie review sentiment analysis using Natural Language Processing.
-- Explored text preprocessing and sentiment classification.
-- Developed a notebook-based deep learning project.
+- Explored sentiment classification of movie reviews.
+- Practiced text preprocessing and NLP workflows.
+- Developed a notebook-based deep-learning project.
 
-🔗 **[View Project Repository](https://github.com/sahilvaidya150-png/Deep-Learning-Projects)**
+🔗 [**View Project Repository**](https://github.com/sahilvaidya150-png/Deep-Learning-Projects)
 
 ---
 
@@ -140,7 +140,7 @@ I enjoy exploring datasets, extracting meaningful insights, developing predictiv
 - Feature Engineering
 - Model Optimization and Evaluation
 - SQL for Data Analysis
-- Data Science Project Development
+- End-to-End Data Science Development
 
 ---
 
@@ -172,7 +172,7 @@ I enjoy exploring datasets, extracting meaningful insights, developing predictiv
 </p>
 
 <p align="center">
-  <b>Open to Entry-Level Data Scientist and Junior Data Scientist Opportunities</b>
+  <strong>Open to entry-level opportunities in Data Analytics, Python Development, and Data Science.</strong>
 </p>
 
 ---
