@@ -12,9 +12,11 @@
   <a href="https://github.com/sahilvaidya150-png">
     <img src="https://komarev.com/ghpvc/?username=sahilvaidya150-png&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
   </a>
-  <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Machine-Learning-orange?style=for-the-badge" alt="Machine Learning"/>
-  <img src="https://img.shields.io/badge/Open%20to-Work-success?style=for-the-badge" alt="Open to Work"/>
+  <img src="https://img.shields.io/badge/Python-Programming-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Programming"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-Data%20Science-orange?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning and Data Science"/>
+  <img src="https://img.shields.io/badge/Deep%20Learning-TensorFlow%20%7C%20Keras-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Deep Learning"/>
+  <img src="https://img.shields.io/badge/SQL-Database%20Querying-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Open%20to-Data%20Scientist%20Roles-success?style=for-the-badge" alt="Open to Data Scientist Roles"/>
 </p>
 
 ---
