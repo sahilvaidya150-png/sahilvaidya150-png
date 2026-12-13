@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Sahil Vaidya
 
 <h3 align="center">
-  Data Scientist | Python Developer | Machine Learning & Deep Learning
+  ASPIRING DATA SCIENTIST | MACHINE LEARNING | PYTHON • SQL • DEEP LEARNING
 </h3>
 
 <p align="center">
